@@ -1,5 +1,5 @@
 # RouterOS Adlist Domains
-# Updated: 2026-12-15 22:48:48 UTC
+# Updated: 2026-12-16 14:04:09 UTC
 # Total: 215887
 0.avmarket.rs
 0.jump.shinyalto.pro

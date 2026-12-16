@@ -1,5 +1,5 @@
 # Title: RouterOS Adlist (Clash geosite:category-ads-all)
-# Last updated: 2026-12-15 22:48:48 UTC
+# Last updated: 2026-12-16 14:04:09 UTC
 # Total rules: 215887
 # Redirection: 127.0.0.1 (Loopback / Anti-Injection Sanitized)
 #
